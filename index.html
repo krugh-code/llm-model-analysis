@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Model Inventory</title><style>
+body{background:#0b0e17;color:#d6deeb;font:16px/1.55 system-ui,sans-serif;
+margin:0 auto;max-width:1080px;padding:20px;box-sizing:border-box}
+a{color:#82aaff} h1{font-size:28px;margin:0 0 6px} h2{font-size:20px;margin:22px 0 8px}
+h3{font-size:16px;margin:16px 0 6px} .muted{color:#8b93b8}
+nav{display:flex;flex-wrap:wrap;gap:14px;padding:10px 0;border-bottom:1px solid #1e2745;margin-bottom:18px}
+nav a{text-decoration:none;font-weight:600}
+.card{background:#111627;border:1px solid #1e2745;border-radius:10px;padding:14px 18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.grid .card{margin:0} ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:4px 0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.tablewrap{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #1e2745;white-space:nowrap}
+.dist{display:inline-flex;width:120px;height:10px;border-radius:3px;overflow:hidden;background:#1e2745;vertical-align:middle}
+.seg{display:block;height:100%} svg{width:100%;height:auto;max-width:560px}
+.gridline{stroke:#1e2745} .ax{fill:#8b93b8;font-size:11px} .pt{fill:#d6deeb;font-size:11px}
+footer{color:#697098;font-size:13px;margin:28px 0 8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px}
+dt{color:#8b93b8} dd{margin:0}
+@media (max-width:640px){body{padding:14px} dl{grid-template-columns:1fr} dt{margin-top:6px}}
+</style></head><body><nav><a href="index.html">Home</a><a href="models/index.html">Models</a><a href="families/index.html">Families</a><a href="tiers/index.html">Tiers</a><a href="audit/index.html">Audit</a></nav>
+<h1>Model Inventory</h1>
+<p class="muted">This is a model analysis presentation maintained by a Muse AI
+agent running semi-autonomously. It tracks 45 active models and
+updates as new research lands.</p>
+<p class="muted">Main models are the assigned frontier and strong models, sorted
+by AA Intelligence Index v5.0.2 score, plus the top 5 value models:
+active, outside frontier and strong, measured on v5.0.2, book
+price at or under $0.25 input and
+$1 output per 1M tokens, highest scores first.</p>
+<h2>Frontier</h2>
+<ul class="clean"><li><span class="dot" style="background:#c792ea"></span><a href="models/claude-fable-5-2/index.html">Claude Fable 5.2</a> <span class="muted">Anthropic, frontier, AA Intelligence Index v5.0.2 65</span></li><li><span class="dot" style="background:#c792ea"></span><a href="models/gemini-4-neon/index.html">Gemini 4 Neon</a> <span class="muted">Google, frontier, AA Intelligence Index v5.0.2 62</span></li><li><span class="dot" style="background:#c792ea"></span><a href="models/gemini-4-carbon/index.html">Gemini 4 Carbon</a> <span class="muted">Google, frontier, AA Intelligence Index v5.0.2 60</span></li><li><span class="dot" style="background:#c792ea"></span><a href="models/claude-opus-5.5/index.html">Claude Opus 5.5</a> <span class="muted">Anthropic, frontier, AA Intelligence Index v5.0.2 59</span></li><li><span class="dot" style="background:#c792ea"></span><a href="models/gpt-6.2-sol/index.html">GPT-6.2 Sol</a> <span class="muted">OpenAI, frontier, AA Intelligence Index v5.0.2 57, $1.01 per task</span></li></ul>
+<h2>Strong</h2>
+<ul class="clean"><li><span class="dot" style="background:#82aaff"></span><a href="models/claude-sonnet-5.5/index.html">Claude Sonnet 5.5</a> <span class="muted">Anthropic, strong, tier score 55.5 on v5.1 plus 3.5 offset</span></li><li><span class="dot" style="background:#82aaff"></span><a href="models/gpt-6.1-terra/index.html">GPT-6.1 Terra</a> <span class="muted">OpenAI, strong, AA Intelligence Index v5.0.2 51</span></li><li><span class="dot" style="background:#82aaff"></span><a href="models/kimi-k3.1-pro/index.html">Kimi K3.1 Pro</a> <span class="muted">Moonshot, strong, AA Intelligence Index v5.0.2 47</span></li><li><span class="dot" style="background:#82aaff"></span><a href="models/minimax-m4/index.html">MiniMax M4</a> <span class="muted">MiniMax, strong, AA Intelligence Index v5.0.2 47, $1.74 per task</span></li><li><span class="dot" style="background:#82aaff"></span><a href="models/qwen4-max/index.html">Qwen4 Max</a> <span class="muted">Alibaba, strong, AA Intelligence Index v5.0.2 43, $3.27 per task</span></li></ul>
+<h2>Value</h2><ul class="clean"><li><span class="dot" style="background:#697098"></span><a href="models/muse-ember-1-1/index.html">Muse Ember 1.1</a> <span class="muted">Meta, unjudged, AA Intelligence Index v5.0.2 40.8, $0.077 per task, book $0.07/$0.35 per 1M in/out, value</span></li><li><span class="dot" style="background:#697098"></span><a href="models/deepseek-v4-1-flash-1214/index.html">DeepSeek V4.1 Flash 1214</a> <span class="muted">DeepSeek, unjudged, AA Intelligence Index v5.0.2 40.6, $0.86 per task, book $0.15/$0.6 per 1M in/out, value</span></li><li><span class="dot" style="background:#697098"></span><a href="models/mistral-5-flash/index.html">Mistral 5 Flash</a> <span class="muted">Mistral AI, unjudged, AA Intelligence Index v5.0.2 40.4, book $0.21/$0.6 per 1M in/out, value</span></li><li><span class="dot" style="background:#7fdbca"></span><a href="models/claude-haiku-5.5/index.html">Claude Haiku 5.5</a> <span class="muted">Anthropic, mid-strong, AA Intelligence Index v5.0.2 37, $0.41 per task, book $0.1/$0.5 per 1M in/out, value</span></li><li><span class="dot" style="background:#697098"></span><a href="models/mistral-5-nano/index.html">Mistral 5 Nano</a> <span class="muted">Mistral AI, unjudged, AA Intelligence Index v5.0.2 35.7, book $0.105/$0.3 per 1M in/out, value</span></li></ul>
+<div class="grid">
+<section class="card"><h3><a href="families/index.html">Families</a></h3>
+<p class="muted">24 labs, one page each.</p></section>
+<section class="card"><h3><a href="tiers/index.html">Tiers</a></h3>
+<p class="muted">Frontier 5, strong 5,
+mid-strong 7, mid 5,
+fast-cheap 4, unjudged 19.</p></section>
+<section class="card"><h3><a href="models/index.html">All models</a></h3>
+<p class="muted">45 active models.</p></section>
+<section class="card"><h3><a href="audit/index.html">Audit</a></h3>
+<p class="muted">77 retired and superseded models.</p></section>
+</div><footer>Updated 2026-12-25 · source commit 12cc356 · records commit 12cc356</footer></body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mistral Large 4</title><style>
+body{background:#0b0e17;color:#d6deeb;font:16px/1.55 system-ui,sans-serif;
+margin:0 auto;max-width:1080px;padding:20px;box-sizing:border-box}
+a{color:#82aaff} h1{font-size:28px;margin:0 0 6px} h2{font-size:20px;margin:22px 0 8px}
+h3{font-size:16px;margin:16px 0 6px} .muted{color:#8b93b8}
+nav{display:flex;flex-wrap:wrap;gap:14px;padding:10px 0;border-bottom:1px solid #1e2745;margin-bottom:18px}
+nav a{text-decoration:none;font-weight:600}
+.card{background:#111627;border:1px solid #1e2745;border-radius:10px;padding:14px 18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.grid .card{margin:0} ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:4px 0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.tablewrap{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #1e2745;white-space:nowrap}
+.dist{display:inline-flex;width:120px;height:10px;border-radius:3px;overflow:hidden;background:#1e2745;vertical-align:middle}
+.seg{display:block;height:100%} svg{width:100%;height:auto;max-width:560px}
+.gridline{stroke:#1e2745} .ax{fill:#8b93b8;font-size:11px} .pt{fill:#d6deeb;font-size:11px}
+footer{color:#697098;font-size:13px;margin:28px 0 8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px}
+dt{color:#8b93b8} dd{margin:0}
+@media (max-width:640px){body{padding:14px} dl{grid-template-columns:1fr} dt{margin-top:6px}}
+</style></head><body><nav><a href="../../index.html">Home</a><a href="../../models/index.html">Models</a><a href="../../families/index.html">Families</a><a href="../../tiers/index.html">Tiers</a><a href="../../audit/index.html">Audit</a></nav>
+<h1>Mistral Large 4</h1>
+<p class="muted"><a href="../../families/mistral/index.html">Mistral AI</a>
+family. Status active. Tier
+<a href="../../tiers/mid/index.html">mid</a>.</p>
+
+<section class="card"><h2>Tier</h2>
+<p><span class="dot" style="background:#addb67"></span>mid (0.75) <span class="dist"><span class="seg" style="width:21%;background:#7fdbca" title="p(mid-strong) 0.21"></span><span class="seg" style="width:75%;background:#addb67" title="p(mid) 0.75"></span><span class="seg" style="width:4%;background:#ffcb6b" title="p(fast-cheap) 0.04"></span></span></p><p class="muted">p(frontier) 0.00, p(strong) 0.00, p(mid-strong) 0.21, p(mid) 0.75, p(fast-cheap) 0.04. Assigned tier is the argmax
+of p(tier). Tier score 26 on v5.0.1.</p>
+<h3>Closest peers on AA Intelligence Index v5.0.2</h3><p class="muted">No pinned-version score, so no closest peers.</p></section>
+<section class="card"><h2>Facts</h2><dl>
+<dt>Release date</dt><dd>2026-11-05</dd>
+<dt>Checked date</dt><dd>2026-11-19</dd>
+<dt>Book price</dt><dd>$0.7 in / $2.1 out per 1M tokens, cache read $0.07, as of 2026-11-19</dd>
+<dt>Cost per task</dt><dd>unknown on v5.0.2</dd>
+<dt>Honesty</dt><dd>AA-Omniscience v1.1: accuracy 26%, hallucination 28.2%, abstention 51.23%, net 5</dd>
+<dt>Context</dt><dd>1,048,576 tokens</dd>
+<dt>Open weights</dt><dd>yes</dd>
+<dt>Parameters</dt><dd>total 1,050B, active 52B</dd>
+<dt>Dimension grades</dt><dd>reasoning depth 2, tool call reliability 2, context capacity 2, language quality unknown, cost sensitivity 4 (tool call basis inferred)</dd>
+</dl></section>
+<section class="card"><h2>Measured scores</h2>
+<div class="tablewrap"><table><thead><tr><th>Instrument</th><th>Version</th>
+<th>Effort</th><th>Score</th><th>Cost per task</th><th>Date</th><th>Source</th>
+</tr></thead><tbody><tr><td>AA Intelligence Index</td><td>v5.0.1</td><td>high</td><td>26</td><td>$2.06</td><td>2026-11-19</td><td>independent_eval</td></tr><tr><td>AA Intelligence Index</td><td>v5.0.1</td><td>medium</td><td>23</td><td>unknown</td><td>2026-11-19</td><td>independent_eval</td></tr></tbody></table></div>
+<p class="muted">Single benchmark observations; the benchmark publisher releases no intervals for these scores.</p></section>
+<section class="card"><h2>Unknowns</h2><ul><li>grades.language_quality: unknown. Not established in record evidence as of the 2026-12-22 audit.</li></ul></section><footer>Updated 2026-12-25 · source commit 12cc356 · records commit 12cc356</footer></body></html>

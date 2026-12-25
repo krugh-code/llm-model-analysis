@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tiers</title><style>
+body{background:#0b0e17;color:#d6deeb;font:16px/1.55 system-ui,sans-serif;
+margin:0 auto;max-width:1080px;padding:20px;box-sizing:border-box}
+a{color:#82aaff} h1{font-size:28px;margin:0 0 6px} h2{font-size:20px;margin:22px 0 8px}
+h3{font-size:16px;margin:16px 0 6px} .muted{color:#8b93b8}
+nav{display:flex;flex-wrap:wrap;gap:14px;padding:10px 0;border-bottom:1px solid #1e2745;margin-bottom:18px}
+nav a{text-decoration:none;font-weight:600}
+.card{background:#111627;border:1px solid #1e2745;border-radius:10px;padding:14px 18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.grid .card{margin:0} ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:4px 0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.tablewrap{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #1e2745;white-space:nowrap}
+.dist{display:inline-flex;width:120px;height:10px;border-radius:3px;overflow:hidden;background:#1e2745;vertical-align:middle}
+.seg{display:block;height:100%} svg{width:100%;height:auto;max-width:560px}
+.gridline{stroke:#1e2745} .ax{fill:#8b93b8;font-size:11px} .pt{fill:#d6deeb;font-size:11px}
+footer{color:#697098;font-size:13px;margin:28px 0 8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px}
+dt{color:#8b93b8} dd{margin:0}
+@media (max-width:640px){body{padding:14px} dl{grid-template-columns:1fr} dt{margin-top:6px}}
+</style></head><body><nav><a href="../index.html">Home</a><a href="../models/index.html">Models</a><a href="../families/index.html">Families</a><a href="../tiers/index.html">Tiers</a><a href="../audit/index.html">Audit</a></nav>
+<h1>Tiers</h1>
+<p>Tiers are probability distributions. Each model carries p(tier) for every
+tier, and the assigned tier is the argmax. A model whose argmax probability is
+below 0.35 is unjudged, and a model with no independent AA Intelligence Index score on
+the v5 scale is unjudged with a flat distribution.</p>
+<p class="muted">Tier algorithm v1 inputs, all from the typed record: the
+AA Intelligence Index score sets the latent center, dimension grades and the
+AA-Omniscience net shift it, missing evidence widens sigma. Tier boundaries on
+the v5.0.x scale are 17, 30, 43, and 59, giving fast-cheap, mid, mid-strong,
+strong, and frontier. A v5.1-only score uses a provisional plus 3.5 offset and
+wider sigma. Single benchmark observations; the benchmark publisher releases no intervals for these scores.</p>
+<div class="grid"><section class="card"><h3><span class="dot" style="background:#c792ea"></span><a href="frontier/index.html">frontier</a></h3><p class="muted">5 active models.</p></section><section class="card"><h3><span class="dot" style="background:#82aaff"></span><a href="strong/index.html">strong</a></h3><p class="muted">5 active models.</p></section><section class="card"><h3><span class="dot" style="background:#7fdbca"></span><a href="mid-strong/index.html">mid-strong</a></h3><p class="muted">7 active models.</p></section><section class="card"><h3><span class="dot" style="background:#addb67"></span><a href="mid/index.html">mid</a></h3><p class="muted">5 active models.</p></section><section class="card"><h3><span class="dot" style="background:#ffcb6b"></span><a href="fast-cheap/index.html">fast-cheap</a></h3><p class="muted">4 active models.</p></section><section class="card"><h3><span class="dot" style="background:#697098"></span><a href="unjudged/index.html">unjudged</a></h3><p class="muted">19 active models.</p></section></div><footer>Updated 2026-12-25 · source commit 12cc356 · records commit 12cc356</footer></body></html>
